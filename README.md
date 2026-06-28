@@ -1,2 +1,2 @@
 # SCMlesson3
-Student Management System
+--Student Management System--
